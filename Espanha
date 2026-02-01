@@ -1,0 +1,95 @@
+
+Plano Plano de Aula Interativo com Ecossistema IA: Conhecendo a Espanha
+
+## 📄 Descrição do Desafio
+
+Este projeto foi desenvolvido como parte do **Desafio de Projeto do Bootcamp Santander Educa IA da DIO**. O objetivo é aplicar os conceitos de Inteligência Artificial, planejamento pedagógico e criatividade para criar um **Plano de Aula Interativo e Personalizado**, incluindo elementos essenciais como Rúbrica de Avaliação e Política de Transparência.
+
+---
+
+## 🎯 Tema e Objetivos do Plano de Aula
+
+### Título da Aula
+
+**Conhecendo a Espanha: Cultura, Geografia e Curiosidades**
+
+### Público-Alvo
+
+* **Nível:** Ensino Fundamental I (turma de 7 anos)  
+* **Duração:** 60 minutos (1 aula)
+
+### Objetivos de Aprendizagem
+
+* Identificar a Espanha no mapa da Europa e reconhecer sua capital.  
+* Conhecer símbolos culturais (bandeira, comidas típicas, festas populares).  
+* Estimular a curiosidade sobre diferentes países e culturas.  
+* Utilizar ferramentas de IA para criar atividades interativas (quiz, histórias, imagens).  
+
+---
+
+## ⚙️ Ecossistema de IA Utilizado
+
+O plano de aula integra diferentes ferramentas de IA para otimizar o processo de ensino-aprendizagem, focando na **interatividade** e na **personalização**.
+
+| Ferramenta de IA | Aplicação no Plano de Aula | Finalidade Pedagógica |
+| :--- | :--- | :--- |
+| **ChatGPT / Copilot** (Modelo de Linguagem) | Criação de histórias curtas e curiosidades sobre a Espanha em linguagem simples. | Tornar o conteúdo acessível e divertido para crianças. |
+| **Ferramentas de geração de imagens** | Produção de imagens da bandeira, monumentos e comidas típicas. | Facilitar a visualização e estimular a imaginação. |
+| **Youtube Kids** (Pesquisa de Vídeos) | Exibição de músicas e danças típicas como o flamenco. | Engajamento e imersão cultural. |
+
+---
+
+## 📚 Plano de Aula Detalhado
+
+### 1. Início e Contextualização (15 minutos)
+* **Engajamento:** Mostrar a bandeira da Espanha e localizar o país no mapa da Europa.  
+* **Fundamentação (Com IA):** Uso de IA para contar uma pequena história: *“Maria viajou para a Espanha e descobriu que lá existe uma festa chamada Tomatina, onde as pessoas brincam jogando tomates uns nos outros.”*
+
+---
+
+### 2. Desenvolvimento e Criação (30 minutos)
+* **Desafio Central:** “O que podemos aprender sobre a Espanha de forma divertida?”  
+* **Atividades com IA:**  
+  - Quiz interativo com perguntas simples (ex.: “Qual é a capital da Espanha?”).  
+  - Geração de imagens de comidas típicas (paella, churros).  
+  - Criação de uma pequena narrativa personalizada sobre uma criança que visita a Espanha.  
+
+---
+
+### 3. Conclusão e Apresentação (15 minutos)
+* **Exposição:** Cada aluno compartilha o que mais gostou de aprender (ex.: bandeira, comida, festa).  
+* **Reflexão:** Conversa sobre como conhecer outros países ajuda a entender o mundo.  
+
+---
+
+## ⚖️ Transparência e Governança de Dados
+
+A política de transparência garante o uso ético e seguro das ferramentas de IA.
+
+| Ponto | Detalhe da Política | Conformidade Legal (LGPD/GDPR) |
+| :--- | :--- | :--- |
+| **Finalidade da IA** | A IA é usada para **criar atividades interativas** e apoiar o aprendizado, sem substituir a experiência humana do professor. | Princípio da Finalidade. |
+| **Autoria e Crédito** | A autoria é dos alunos e do professor. A IA é citada como ferramenta de apoio. | Princípio da Prestação de Contas (Accountability). |
+| **Privacidade** | Nenhum dado pessoal dos alunos será inserido nos *prompts*. Apenas ideias pedagógicas. | Princípio da Minimização de Dados e Segurança. |
+| **Viés e Ética** | Discussão sobre possíveis vieses culturais e como respeitar diferentes tradições. | Princípio da Não Discriminação. |
+
+---
+
+## ✅ Rubrica de Avaliação (30 Pontos)
+
+A avaliação foca na participação, curiosidade e uso das ferramentas de IA.
+
+| Critério | Peso | Foco da Avaliação |
+| :--- | :--- | :--- |
+| **1. Participação e Engajamento** | 10 pontos | Interesse demonstrado durante as atividades e interação com os colegas. |
+| **2. Uso da IA nas Atividades** | 10 pontos | Capacidade de compreender e interagir com quizzes, histórias e imagens geradas. |
+| **3. Reflexão Final** | 10 pontos | Clareza ao compartilhar o que aprendeu e valorização da diversidade cultural. |
+
+---
+
+## 🔗 Recursos e Documentação
+
+* **Repositório do Projeto:** `[Link para o Repositório](https://github.com/seuusuario/PlanoDeAula_IA_Espanha)`  
+* **Materiais Complementares DIO:**  
+  * [GitHub Quick Start](https://github.com/digitalinnovationone/github-quickstart)  
+  * [GitBook: Formação GitHub Certification](https://aline-antunes.gitbook.io/formacao-fundamentos-github)  
